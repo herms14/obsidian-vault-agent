@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Obsidian
+.obsidian/
+
+# Node modules (if any future development)
+node_modules/
+
+# Personal settings
+settings.local.json
+
+# Backup files
+*.bak
+*.backup

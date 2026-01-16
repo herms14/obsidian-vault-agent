@@ -1,0 +1,124 @@
+# Your Vault Name - Vault Agent Instructions
+
+> Copy this file to your vault root as `CLAUDE.md` and customize for your setup
+
+## Quick Start
+
+### Available Skills (Slash Commands)
+
+| Command | Description |
+|---------|-------------|
+| `/vault-agent` | 🤖 Main menu - see all options |
+| `/vault-health` | 🏥 Run comprehensive health check |
+| `/update-changelog` | 📋 Document recent changes |
+| `/orphan-check` | 🔍 Find unlinked notes |
+| `/frontmatter-fix` | 📝 Validate and fix metadata |
+| `/moc-sync` | 🗺️ Update Maps of Content |
+| `/learning-status` | 📚 Check study progress |
+| `/weekly-review` | 📅 Generate weekly summary |
+| `/suggest-links` | 🔗 Find connection opportunities |
+| `/quick-capture` | ⚡ Create new notes quickly |
+
+### Reducing Permission Prompts
+
+Add to `~/.claude/settings.json`:
+
+```json
+{
+  "permissions": {
+    "allow": [
+      "Read(YOUR_VAULT_PATH/**)",
+      "Write(YOUR_VAULT_PATH/**)",
+      "Edit(YOUR_VAULT_PATH/**)",
+      "Glob(**)",
+      "Grep(**)"
+    ]
+  }
+}
+```
+
+---
+
+## Vault Overview
+
+<!-- CUSTOMIZE THIS SECTION -->
+
+**Name**: Your Vault Name
+**Owner**: Your Name
+**Purpose**: What you use this vault for
+
+## Folder Structure
+
+<!-- UPDATE TO MATCH YOUR VAULT -->
+
+| Folder | Purpose |
+|--------|---------|
+| `notes/` | General notes |
+| `projects/` | Project documentation |
+| `daily/` | Daily notes |
+| `templates/` | Note templates |
+| `archive/` | Archived content |
+| `attachments/` | Media files |
+
+## Core Agent Responsibilities
+
+### 1. Changelog Management
+
+**File**: `changelog.md` (or your preferred location)
+
+When creating, modifying, or deleting files:
+1. Update changelog under current date
+2. Use Keep a Changelog format
+3. Categories: Added, Changed, Fixed, Removed, Improved
+
+### 2. Frontmatter Standards
+
+Every note should have:
+```yaml
+---
+tags: [tag1, tag2]      # Array format
+created: YYYY-MM-DD     # Creation date
+updated: YYYY-MM-DD     # Last modification date
+---
+```
+
+### 3. Tag Hierarchy
+
+<!-- CUSTOMIZE YOUR TAG SYSTEM -->
+
+```
+#type/         → note, project, meeting, reference
+#area/         → work, personal, learning
+#status/       → active, completed, archived
+```
+
+### 4. MOC Structure
+
+<!-- DEFINE YOUR MAPS OF CONTENT -->
+
+| MOC | Location | Covers |
+|-----|----------|--------|
+| Main Dashboard | `index.md` | Everything |
+| Projects | `projects/index.md` | Active work |
+| Learning | `learning/index.md` | Study notes |
+
+## Important Files
+
+<!-- LIST YOUR KEY FILES -->
+
+| Purpose | Path |
+|---------|------|
+| Main Dashboard | `index.md` |
+| Changelog | `changelog.md` |
+| Inbox | `inbox/` |
+
+## Behavioral Guidelines
+
+1. **Always update changelog** when making significant changes
+2. **Preserve existing content** - never delete without asking
+3. **Follow existing patterns** - match the style of existing files
+4. **Link liberally** - suggest connections when appropriate
+
+---
+
+*Customize this file to match your vault structure and preferences*
